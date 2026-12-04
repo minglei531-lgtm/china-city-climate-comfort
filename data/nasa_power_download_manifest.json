@@ -1,0 +1,40 @@
+{
+  "source": "NASA POWER Hourly API",
+  "endpoint": "https://power.larc.nasa.gov/api/temporal/hourly/point",
+  "community": "RE",
+  "requested_fields": [
+    "T2M",
+    "RH2M",
+    "T2MDEW",
+    "WS10M",
+    "WD10M",
+    "PRECTOTCORR",
+    "ALLSKY_SFC_SW_DWN"
+  ],
+  "field_sources": {
+    "temperature_humidity_dewpoint_wind_precipitation": "MERRA-2, nominal 0.5° latitude x 0.625° longitude",
+    "shortwave_radiation": "CERES SYN1deg, nominal 1° grid; NASA POWER hourly Wh/m² values"
+  },
+  "start_utc": "20151130",
+  "end_utc": "20251231",
+  "output_timezone": "Asia/Shanghai (UTC+8 fixed offset)",
+  "city_count_requested": 150,
+  "city_count_downloaded": 150,
+  "city_count_not_downloaded": 0,
+  "city_count_failed": 0,
+  "status": "complete",
+  "rate_limited": false,
+  "grid_points_per_city": 1,
+  "grid_sample_rule": "single city-center coordinate snapped to NASA POWER native model grid; the coarse source cell is not a built-up area mean",
+  "solar_proxy": "count hourly global shortwave radiation >=120 Wh/m² as one bright-hour proxy; not measured sunshine duration or direct-normal WMO sunshine duration",
+  "missing_policy": "-999 and nonfinite source values become missing; no interpolation; periods with <99% valid core hours excluded from metric summaries",
+  "raw_data_dir": "data\\nasa_power_hourly",
+  "metrics_file": "data\\nasa_power_city_metrics_2016_2025.csv",
+  "point_metrics_file": "data\\nasa_power_point_metrics_2016_2025.csv",
+  "status_file": "data\\city_download_status_nasa_power.csv",
+  "errors_file": "data\\nasa_power_download_errors.csv",
+  "retrieved_at_local": "2026-12-04T16:51:55+08:00",
+  "wind_chill_height_conversion": "NASA/CMFD 10m wind converted to 1.524m with a 1/7 power law before the NWS wind-chill formula; approximate urban exposure height",
+  "metrics_recomputed_from_local_raw_files": true,
+  "metrics_recomputed_at_local": "2026-12-04T17:28:32+08:00"
+}

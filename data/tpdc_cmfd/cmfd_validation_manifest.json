@@ -1,0 +1,867 @@
+{
+  "source": "国家青藏高原科学数据中心 CMFD 2.0",
+  "dataset_url": "https://data.tpdc.ac.cn/zh-hans/data/e60dfd96-5fd8-493f-beae-e8e5d24dece4",
+  "dataset_id": "e60dfd96-5fd8-493f-beae-e8e5d24dece4",
+  "product": "Data_forcing_03hr_010deg",
+  "download_method": "TPDC公开的batchDownloadByFileId接口，POST noToken=true；不使用账户登录或未公开接口",
+  "source_resolution": "0.1°，3小时；近地面气象强迫，1951—2024",
+  "output_timezone": "Asia/Shanghai（将数据集UTC坐标固定加8小时）",
+  "requested_years": [
+    2016,
+    2020,
+    2024
+  ],
+  "sampled_months": [
+    "2015-12",
+    "2016-01",
+    "2016-02",
+    "2016-06",
+    "2016-07",
+    "2016-08",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-06",
+    "2024-07",
+    "2024-08"
+  ],
+  "variables": [
+    "Temp",
+    "RHum",
+    "Wind",
+    "Prec",
+    "SRad"
+  ],
+  "variable_units": {
+    "Temp": "K",
+    "RHum": "%",
+    "Wind": "m s-1",
+    "Prec": "kg m-2 s-1",
+    "SRad": "W m-2"
+  },
+  "city_count": 150,
+  "city_grid_rule": "每城中心最近格点周边3×3格有效值平均；不是建成区边界平均",
+  "output_file": "data\\tpdc_cmfd\\cmfd_3hourly_seasonal_sample_2016_2020_2024.csv.gz",
+  "status": "complete",
+  "completed_months": [
+    "2015-12",
+    "2016-01",
+    "2016-02",
+    "2016-06",
+    "2016-07",
+    "2016-08",
+    "2019-12",
+    "2020-01",
+    "2020-02",
+    "2020-06",
+    "2020-07",
+    "2020-08",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-06",
+    "2024-07",
+    "2024-08"
+  ],
+  "failed_months": {},
+  "note": "这只是对2016、2020、2024冬夏季月份的国内数据抽样校验，不是2016—2025完整主序列；2025年不在CMFD 2.0当前时段内。",
+  "file_downloads": [
+    {
+      "month": "2015-12",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "2912e6cb-ce15-4f22-b645-61937f24eef5",
+      "bytes_downloaded": 119373071
+    },
+    {
+      "month": "2015-12",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "f8323b02-71c5-49ac-a046-38976977455d",
+      "bytes_downloaded": 117266557
+    },
+    {
+      "month": "2015-12",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "744789a4-6c5b-41ed-92d1-617bef0cae25",
+      "bytes_downloaded": 107624264
+    },
+    {
+      "month": "2015-12",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "bcf38580-4f9c-4d52-8a87-ab67c91e07a1",
+      "bytes_downloaded": 34976828
+    },
+    {
+      "month": "2015-12",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "c5171d29-f903-4aa0-9faf-f6d82cd70f87",
+      "bytes_downloaded": 25669647
+    },
+    {
+      "month": "2016-01",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "62c5b015-1be2-46f0-a736-497f5e133fe0",
+      "bytes_downloaded": 107783833
+    },
+    {
+      "month": "2016-01",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "6f711bda-912f-4c8c-b2d6-a15d8e3e2589",
+      "bytes_downloaded": 33669166
+    },
+    {
+      "month": "2016-01",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "e503aa42-331a-41d7-9997-3a8f6503dc09",
+      "bytes_downloaded": 26946001
+    },
+    {
+      "month": "2016-01",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "57616a96-b74d-41ad-9d7d-26470983baf6",
+      "bytes_downloaded": 118113329
+    },
+    {
+      "month": "2016-01",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "90778dd4-25b0-4e65-ab88-f367ec5db7c9",
+      "bytes_downloaded": 119094674
+    },
+    {
+      "month": "2015-12",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "2912e6cb-ce15-4f22-b645-61937f24eef5",
+      "bytes_downloaded": 119373071
+    },
+    {
+      "month": "2015-12",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "744789a4-6c5b-41ed-92d1-617bef0cae25",
+      "bytes_downloaded": 107624264
+    },
+    {
+      "month": "2015-12",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "f8323b02-71c5-49ac-a046-38976977455d",
+      "bytes_downloaded": 117266557
+    },
+    {
+      "month": "2015-12",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "bcf38580-4f9c-4d52-8a87-ab67c91e07a1",
+      "bytes_downloaded": 34976828
+    },
+    {
+      "month": "2015-12",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "c5171d29-f903-4aa0-9faf-f6d82cd70f87",
+      "bytes_downloaded": 25669647
+    },
+    {
+      "month": "2015-12",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "744789a4-6c5b-41ed-92d1-617bef0cae25",
+      "bytes_downloaded": 107624264
+    },
+    {
+      "month": "2015-12",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "f8323b02-71c5-49ac-a046-38976977455d",
+      "bytes_downloaded": 117266557
+    },
+    {
+      "month": "2015-12",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "2912e6cb-ce15-4f22-b645-61937f24eef5",
+      "bytes_downloaded": 119373071
+    },
+    {
+      "month": "2015-12",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "bcf38580-4f9c-4d52-8a87-ab67c91e07a1",
+      "bytes_downloaded": 34976828
+    },
+    {
+      "month": "2015-12",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "c5171d29-f903-4aa0-9faf-f6d82cd70f87",
+      "bytes_downloaded": 25669647
+    },
+    {
+      "month": "2015-12",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "744789a4-6c5b-41ed-92d1-617bef0cae25",
+      "bytes_downloaded": 107624264
+    },
+    {
+      "month": "2015-12",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "f8323b02-71c5-49ac-a046-38976977455d",
+      "bytes_downloaded": 117266557
+    },
+    {
+      "month": "2015-12",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "2912e6cb-ce15-4f22-b645-61937f24eef5",
+      "bytes_downloaded": 119373071
+    },
+    {
+      "month": "2015-12",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "bcf38580-4f9c-4d52-8a87-ab67c91e07a1",
+      "bytes_downloaded": 34976828
+    },
+    {
+      "month": "2015-12",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201512.nc",
+      "file_id": "c5171d29-f903-4aa0-9faf-f6d82cd70f87",
+      "bytes_downloaded": 25669647
+    },
+    {
+      "month": "2016-01",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "62c5b015-1be2-46f0-a736-497f5e133fe0",
+      "bytes_downloaded": 107783833
+    },
+    {
+      "month": "2016-01",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "57616a96-b74d-41ad-9d7d-26470983baf6",
+      "bytes_downloaded": 118113329
+    },
+    {
+      "month": "2016-01",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "90778dd4-25b0-4e65-ab88-f367ec5db7c9",
+      "bytes_downloaded": 119094674
+    },
+    {
+      "month": "2016-01",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "6f711bda-912f-4c8c-b2d6-a15d8e3e2589",
+      "bytes_downloaded": 33669166
+    },
+    {
+      "month": "2016-01",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201601.nc",
+      "file_id": "e503aa42-331a-41d7-9997-3a8f6503dc09",
+      "bytes_downloaded": 26946001
+    },
+    {
+      "month": "2016-02",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201602.nc",
+      "file_id": "15854576-10de-4878-b6b1-d8cf076f8481",
+      "bytes_downloaded": 100962492
+    },
+    {
+      "month": "2016-02",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201602.nc",
+      "file_id": "2c33fd4b-3d9f-45b4-9d8f-64238d708dd2",
+      "bytes_downloaded": 112767269
+    },
+    {
+      "month": "2016-02",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201602.nc",
+      "file_id": "d8d9b8d3-fb97-4fea-aa7b-e540eb7d4815",
+      "bytes_downloaded": 112492162
+    },
+    {
+      "month": "2016-02",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201602.nc",
+      "file_id": "3b9391d9-4d88-429b-9ba4-0243ef854be5",
+      "bytes_downloaded": 28760020
+    },
+    {
+      "month": "2016-02",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201602.nc",
+      "file_id": "3e70a92c-8af8-4ef4-9bc7-b0f69d9ed8ff",
+      "bytes_downloaded": 28277292
+    },
+    {
+      "month": "2016-06",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201606.nc",
+      "file_id": "bb3a35a0-6643-4c2d-9a6b-3dd76150951a",
+      "bytes_downloaded": 102601220
+    },
+    {
+      "month": "2016-06",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201606.nc",
+      "file_id": "3781735f-ff0a-4fb9-9414-f52da97de542",
+      "bytes_downloaded": 114573756
+    },
+    {
+      "month": "2016-06",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201606.nc",
+      "file_id": "36761743-9dd9-4d85-b2e5-c7d621898d7c",
+      "bytes_downloaded": 114666114
+    },
+    {
+      "month": "2016-06",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201606.nc",
+      "file_id": "061b98bf-eb31-4005-b98f-d4fd25b5281f",
+      "bytes_downloaded": 39651741
+    },
+    {
+      "month": "2016-06",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201606.nc",
+      "file_id": "5a6fa051-1fad-4402-8ff2-958d7ee41c49",
+      "bytes_downloaded": 70472139
+    },
+    {
+      "month": "2016-07",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201607.nc",
+      "file_id": "08834ae7-7f5f-418b-b95c-d469f0bf8923",
+      "bytes_downloaded": 115482238
+    },
+    {
+      "month": "2016-07",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201607.nc",
+      "file_id": "ec7326ff-0b35-44a1-b294-1e09325c91d6",
+      "bytes_downloaded": 105652278
+    },
+    {
+      "month": "2016-07",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201607.nc",
+      "file_id": "c6676935-f41c-4307-9f87-aaa11d059065",
+      "bytes_downloaded": 118401755
+    },
+    {
+      "month": "2016-07",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201607.nc",
+      "file_id": "40a579ff-b314-48d8-852d-49278b4ef90d",
+      "bytes_downloaded": 40170849
+    },
+    {
+      "month": "2016-07",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201607.nc",
+      "file_id": "c3be2c55-56a6-401c-a6a6-a7c02278f4d2",
+      "bytes_downloaded": 80266672
+    },
+    {
+      "month": "2016-08",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201608.nc",
+      "file_id": "315a2de0-6b6a-4fc7-b0e1-60dc678b9f75",
+      "bytes_downloaded": 115266257
+    },
+    {
+      "month": "2016-08",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201608.nc",
+      "file_id": "d8dd661d-2624-439f-95d1-6678ff451d3a",
+      "bytes_downloaded": 118473982
+    },
+    {
+      "month": "2016-08",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201608.nc",
+      "file_id": "e355d0dc-2cee-483a-8fcc-b9bcd4f2ddb2",
+      "bytes_downloaded": 105585773
+    },
+    {
+      "month": "2016-08",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201608.nc",
+      "file_id": "3fde7dc4-4b72-4b84-bf0a-630ac1e54132",
+      "bytes_downloaded": 37596735
+    },
+    {
+      "month": "2016-08",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201608.nc",
+      "file_id": "290d96a8-a111-4410-87cf-d5c2b9a01c01",
+      "bytes_downloaded": 73220443
+    },
+    {
+      "month": "2019-12",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_201912.nc",
+      "file_id": "353d77c1-fdac-43b5-9398-9fcab806d69f",
+      "bytes_downloaded": 107729088
+    },
+    {
+      "month": "2019-12",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_201912.nc",
+      "file_id": "33494de5-950e-4fd9-a9b6-1e98dfe59d88",
+      "bytes_downloaded": 31985343
+    },
+    {
+      "month": "2019-12",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_201912.nc",
+      "file_id": "fa14359b-3cff-4ec6-a6d5-b6766f3e0787",
+      "bytes_downloaded": 30028302
+    },
+    {
+      "month": "2019-12",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_201912.nc",
+      "file_id": "219c6c34-d1d2-4f0b-b6e9-3986f241ccbd",
+      "bytes_downloaded": 119208764
+    },
+    {
+      "month": "2019-12",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_201912.nc",
+      "file_id": "30b0508a-682f-402f-b79a-096988f3a69d",
+      "bytes_downloaded": 116826109
+    },
+    {
+      "month": "2020-01",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202001.nc",
+      "file_id": "e1b74c3d-6f1e-4545-ac18-8263b25ffdd2",
+      "bytes_downloaded": 107889569
+    },
+    {
+      "month": "2020-01",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202001.nc",
+      "file_id": "a185e6fb-1db6-4f5d-b719-ec47b3ee13fb",
+      "bytes_downloaded": 116572335
+    },
+    {
+      "month": "2020-01",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202001.nc",
+      "file_id": "7757bdd8-d3c8-44b5-b489-7baca3449d68",
+      "bytes_downloaded": 31189835
+    },
+    {
+      "month": "2020-01",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202001.nc",
+      "file_id": "8a0459fb-d8df-4056-aa9f-cbca3eac4844",
+      "bytes_downloaded": 41015966
+    },
+    {
+      "month": "2020-01",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202001.nc",
+      "file_id": "cdbfe653-527e-4c45-a6a6-6c81298e90b8",
+      "bytes_downloaded": 119880530
+    },
+    {
+      "month": "2020-02",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202002.nc",
+      "file_id": "534b4b02-4616-490c-b665-003dc1ad24e8",
+      "bytes_downloaded": 100857091
+    },
+    {
+      "month": "2020-02",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202002.nc",
+      "file_id": "2fb8c101-fcba-4cc9-9fcc-b975e0a8f972",
+      "bytes_downloaded": 112164885
+    },
+    {
+      "month": "2020-02",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202002.nc",
+      "file_id": "b5a29cb5-081c-4f3c-b830-f9fed9e2e623",
+      "bytes_downloaded": 112989667
+    },
+    {
+      "month": "2020-02",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202002.nc",
+      "file_id": "dde4c74a-9166-42cd-99a9-19a8463fe965",
+      "bytes_downloaded": 34405279
+    },
+    {
+      "month": "2020-02",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202002.nc",
+      "file_id": "ba12fd91-5ec8-44e6-a95d-eb9b69f0c26b",
+      "bytes_downloaded": 32335838
+    },
+    {
+      "month": "2020-06",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202006.nc",
+      "file_id": "3e3b4830-fcf7-4e45-9203-81e0e97a680d",
+      "bytes_downloaded": 102686312
+    },
+    {
+      "month": "2020-06",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202006.nc",
+      "file_id": "6fc1b5e0-82ea-47a4-adde-98d083d88773",
+      "bytes_downloaded": 115011569
+    },
+    {
+      "month": "2020-06",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202006.nc",
+      "file_id": "e4b41e2a-32f0-47ec-b5c3-910bd51e5873",
+      "bytes_downloaded": 117665606
+    },
+    {
+      "month": "2020-06",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202006.nc",
+      "file_id": "476196d9-88a9-4b38-869c-477ae8104ad2",
+      "bytes_downloaded": 45847216
+    },
+    {
+      "month": "2020-06",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202006.nc",
+      "file_id": "3086bb9d-57a6-4b60-a5e5-6014b00610ef",
+      "bytes_downloaded": 66364517
+    },
+    {
+      "month": "2020-07",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202007.nc",
+      "file_id": "ff59733b-705d-4e21-9756-a228d0441355",
+      "bytes_downloaded": 105742927
+    },
+    {
+      "month": "2020-07",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202007.nc",
+      "file_id": "c431a4c7-f700-441f-a7de-3d1caef162f5",
+      "bytes_downloaded": 116412389
+    },
+    {
+      "month": "2020-07",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202007.nc",
+      "file_id": "e8817c0e-cb50-40cf-9940-46b48143c66f",
+      "bytes_downloaded": 75191919
+    },
+    {
+      "month": "2020-07",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202007.nc",
+      "file_id": "cd2085bd-6693-4360-8911-722f5c48d1f8",
+      "bytes_downloaded": 120968805
+    },
+    {
+      "month": "2020-07",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202007.nc",
+      "file_id": "d60d59d7-e01b-440a-adb2-70d3ef7ab575",
+      "bytes_downloaded": 46348188
+    },
+    {
+      "month": "2023-12",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "f98e0592-0ea4-441d-bdbc-d6b4502cff02",
+      "bytes_downloaded": 116544486
+    },
+    {
+      "month": "2023-12",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "998c8b6e-24bf-49a3-8fae-9993e112b8de",
+      "bytes_downloaded": 117968183
+    },
+    {
+      "month": "2023-12",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "f7741669-5ead-43ca-9cba-38cbada8b150",
+      "bytes_downloaded": 107614235
+    },
+    {
+      "month": "2024-01",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202401.nc",
+      "file_id": "5135888b-e4e1-49b3-bae2-463beacfa44c",
+      "bytes_downloaded": 117839937
+    },
+    {
+      "month": "2024-01",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202401.nc",
+      "file_id": "a928387f-195e-4ed4-b573-8aaa141ad6df",
+      "bytes_downloaded": 107780777
+    },
+    {
+      "month": "2024-01",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202401.nc",
+      "file_id": "d7a728c5-245e-4b8d-9566-1f346b232838",
+      "bytes_downloaded": 32353273
+    },
+    {
+      "month": "2024-01",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202401.nc",
+      "file_id": "b0ef06f8-db57-47fe-ba1c-d9bb3f44d4de",
+      "bytes_downloaded": 53399484
+    },
+    {
+      "month": "2024-01",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202401.nc",
+      "file_id": "7419f57c-c474-45f1-ae6e-3f812fbaf1cb",
+      "bytes_downloaded": 116851814
+    },
+    {
+      "month": "2024-02",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202402.nc",
+      "file_id": "e20fb4af-436e-4c9c-8627-e000698ace6b",
+      "bytes_downloaded": 100898528
+    },
+    {
+      "month": "2024-02",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202402.nc",
+      "file_id": "cb178fb1-c717-4e80-a88e-9c3807d66a7f",
+      "bytes_downloaded": 109397001
+    },
+    {
+      "month": "2024-02",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202402.nc",
+      "file_id": "d8032923-1bc5-4b29-8b9b-b4a9db59b69c",
+      "bytes_downloaded": 111543380
+    },
+    {
+      "month": "2024-02",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202402.nc",
+      "file_id": "64ac18d2-7d25-4f93-92ad-777343ee84b2",
+      "bytes_downloaded": 35897680
+    },
+    {
+      "month": "2024-02",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202402.nc",
+      "file_id": "b2beb4a0-8704-487f-993a-3ced1e477b68",
+      "bytes_downloaded": 54284702
+    },
+    {
+      "month": "2024-06",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202406.nc",
+      "file_id": "9b8f0883-1867-46b7-a4f0-a79dcc2962bf",
+      "bytes_downloaded": 114597375
+    },
+    {
+      "month": "2024-06",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202406.nc",
+      "file_id": "8f33a282-ab16-490d-9aba-cb512cc88667",
+      "bytes_downloaded": 71772577
+    },
+    {
+      "month": "2024-06",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202406.nc",
+      "file_id": "7434e45b-4f12-4737-98b5-6256fc81103e",
+      "bytes_downloaded": 115539149
+    },
+    {
+      "month": "2024-06",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202406.nc",
+      "file_id": "b82e0369-cdb4-4460-b24a-2d3a126e50fb",
+      "bytes_downloaded": 102700385
+    },
+    {
+      "month": "2024-06",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202406.nc",
+      "file_id": "818b4e65-da1e-44b9-a52c-b705f0035b56",
+      "bytes_downloaded": 76769187
+    },
+    {
+      "month": "2024-07",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202407.nc",
+      "file_id": "3497780a-a769-48ab-90d4-4e736913b7fb",
+      "bytes_downloaded": 105677230
+    },
+    {
+      "month": "2024-07",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202407.nc",
+      "file_id": "67a46546-6cc5-4177-bdcc-c2ab9bcb70a1",
+      "bytes_downloaded": 118804515
+    },
+    {
+      "month": "2024-07",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202407.nc",
+      "file_id": "a5137169-1dc3-4305-8791-ba9d7ae5a805",
+      "bytes_downloaded": 115472993
+    },
+    {
+      "month": "2024-07",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202407.nc",
+      "file_id": "ff4958cb-7106-4447-b77d-74d849babb4c",
+      "bytes_downloaded": 79619517
+    },
+    {
+      "month": "2024-07",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202407.nc",
+      "file_id": "5c99ce19-0b96-4483-9737-c80410eda9ee",
+      "bytes_downloaded": 79203055
+    },
+    {
+      "month": "2024-08",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202408.nc",
+      "file_id": "f628955a-73e1-4f7e-91ae-7e969e897329",
+      "bytes_downloaded": 105637653
+    },
+    {
+      "month": "2024-08",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202408.nc",
+      "file_id": "27c42625-5101-4174-aa7e-b40bd49101b0",
+      "bytes_downloaded": 115016951
+    },
+    {
+      "month": "2024-08",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202408.nc",
+      "file_id": "431edb9c-dc46-428f-9a53-d4d70d6d3500",
+      "bytes_downloaded": 117879434
+    },
+    {
+      "month": "2024-08",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202408.nc",
+      "file_id": "edf5c32c-5c46-442d-b140-0704f0eafc67",
+      "bytes_downloaded": 88065458
+    },
+    {
+      "month": "2024-08",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202408.nc",
+      "file_id": "96f35136-ca5d-4700-ad34-b0869c1a1088",
+      "bytes_downloaded": 74621863
+    },
+    {
+      "month": "2020-08",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202008.nc",
+      "file_id": "d22f8447-bd15-4189-b82e-5484b462875d",
+      "bytes_downloaded": 115239668
+    },
+    {
+      "month": "2020-08",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202008.nc",
+      "file_id": "3f31f2da-2deb-4273-898a-1df7808cda43",
+      "bytes_downloaded": 75762479
+    },
+    {
+      "month": "2020-08",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202008.nc",
+      "file_id": "664b660c-d1e8-4310-9ce5-c096e3a54662",
+      "bytes_downloaded": 44133298
+    },
+    {
+      "month": "2020-08",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202008.nc",
+      "file_id": "be33b77d-e1e9-4e3b-b029-16392c828f21",
+      "bytes_downloaded": 105593718
+    },
+    {
+      "month": "2020-08",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202008.nc",
+      "file_id": "846943a5-8dcf-4f39-b3a1-4dab344ab307",
+      "bytes_downloaded": 121135763
+    },
+    {
+      "month": "2023-12",
+      "variable": "Temp",
+      "file_name": "temp_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "f7741669-5ead-43ca-9cba-38cbada8b150",
+      "bytes_downloaded": 107614235
+    },
+    {
+      "month": "2023-12",
+      "variable": "RHum",
+      "file_name": "rhum_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "998c8b6e-24bf-49a3-8fae-9993e112b8de",
+      "bytes_downloaded": 117968183
+    },
+    {
+      "month": "2023-12",
+      "variable": "Wind",
+      "file_name": "wind_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "f98e0592-0ea4-441d-bdbc-d6b4502cff02",
+      "bytes_downloaded": 116544486
+    },
+    {
+      "month": "2023-12",
+      "variable": "Prec",
+      "file_name": "prec_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "730cbf1e-40e2-4f8b-b70a-7c6924cd0994",
+      "bytes_downloaded": 32030693
+    },
+    {
+      "month": "2023-12",
+      "variable": "SRad",
+      "file_name": "srad_CMFD_V0200_B-01_03hr_010deg_202312.nc",
+      "file_id": "ae1221af-8f88-4b32-830e-dd40e201e3e7",
+      "bytes_downloaded": 30149943
+    }
+  ]
+}

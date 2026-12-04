@@ -1,0 +1,39 @@
+{
+  "source": "Open-Meteo Historical Weather API",
+  "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+  "model": "ERA5-Seamless",
+  "requested_fields": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "dew_point_2m",
+    "wind_speed_10m",
+    "wind_direction_10m",
+    "precipitation",
+    "shortwave_radiation",
+    "sunshine_duration"
+  ],
+  "model_resolution_note": "温度/湿度使用ERA5-Land约0.1°；风、降水、短波辐射和模型日照时数使用ERA5约0.25°，按Open-Meteo数据说明拼接",
+  "start_date": "2015-12-01",
+  "end_date": "2025-12-31",
+  "timezone": "Asia/Shanghai",
+  "city_count_requested": 150,
+  "city_count_downloaded": 4,
+  "grid_points_per_city": 5,
+  "grid_sample_rule": "中心点及北、南、东、西邻点；约8—9公里；每点先算指标再做城市平均",
+  "city_count_failed": 1,
+  "missing_policy": "不插补；低于99%有效小时的年份不纳入该点该期指标，完整性写入逐点表",
+  "metrics_file": "data\\city_metrics_2016_2025.csv",
+  "grid_metrics_file": "data\\grid_sample_metrics.csv",
+  "errors_file": "data\\download_errors.csv",
+  "retrieved_at_local": "2026-12-04T15:49:26+08:00",
+  "city_count_not_downloaded": 146,
+  "status": "partial",
+  "rate_limited": true,
+  "rate_limit_observed": {
+    "http_status": 429,
+    "reason": "Hourly API request limit exceeded",
+    "retry_after_seconds": 1077,
+    "hourly_limit_remaining": 0
+  },
+  "city_status_file": "data\\city_download_status.csv"
+}
